@@ -1,311 +1,251 @@
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>سولارنا | نصب پنل خورشیدی — کاهش قبض برق تا ۸۵٪</title>
-  <meta name="description" content="سولارنا — پیشرو در راه‌حل‌های انرژی خورشیدی ایران. نصب پنل خورشیدی خانگی و صنعتی. کاهش قبض برق تا ۸۵٪. مشاوره رایگان.">
-  <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://solarna.ir/">
-  <meta property="og:title"       content="سولارنا | نصب پنل خورشیدی">
-  <meta property="og:description" content="کاهش قبض برق تا ۸۵٪ با سیستم‌های خورشیدی سولارنا.">
-  <meta property="og:url"         content="https://solarna.ir/">
-  <meta property="og:type"        content="website">
-  <meta property="og:image"       content="https://solarna.ir/og.jpg">
-  <meta name="twitter:card"       content="summary_large_image">
-  <meta name="theme-color"        content="#0a0a0a">
-  <link rel="stylesheet" href="css/style.css">
-  <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"LocalBusiness","name":"سولارنا","url":"https://solarna.ir",
-   "description":"ارائه‌دهنده سیستم‌های انرژی خورشیدی در ایران",
-   "address":{"@type":"PostalAddress","addressLocality":"مشهد","addressCountry":"IR"},
-   "telephone":"+989333588420","priceRange":"$$"}
-  </script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>سولارنا | معرفی شرکت برای همکاران</title>
+<meta name="description" content="سولارنا، پیمانکار کامل سیستم‌های خورشیدی در مشهد و خراسان رضوی: طراحی، اجرا و تعمیرات. نمونه کارها و نمونه قرارداد.">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#1a1a1a; --muted:#5b5b57; --line:#e4e1d8; --paper:#fbfaf7; --white:#fff;
+  --gold:#d9a528; --gold-deep:#8a6510; --gold-soft:#f6ecd0;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font-family:Vazirmatn,Tahoma,sans-serif;color:var(--ink);background:var(--paper);line-height:1.9;font-size:16px}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:5;background:rgba(251,250,247,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
+header img{height:44px;width:auto;display:block}
+nav{display:flex;gap:4px;overflow-x:auto}
+nav a{text-decoration:none;padding:6px 12px;border-radius:6px;font-size:15px;white-space:nowrap;color:var(--muted)}
+nav a:hover{background:var(--gold-soft);color:var(--ink)}
+section{padding:72px 0;border-bottom:1px solid var(--line)}
+h1{font-size:clamp(28px,5vw,46px);line-height:1.5;font-weight:800;max-width:17em}
+h2{font-size:clamp(23px,3.5vw,30px);font-weight:800;margin-bottom:8px}
+.lead{color:var(--muted);max-width:40em;margin-top:16px}
+.sec-intro{color:var(--muted);max-width:40em;margin-bottom:32px}
+
+/* hero */
+.hero{padding:64px 0 56px}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.spec{background:var(--ink);color:#f2efe6;border-radius:14px;padding:22px 24px;direction:ltr;font-family:Consolas,Menlo,monospace;font-size:14px;line-height:2.1}
+.spec .k{color:#a9a597}
+.spec .v{color:var(--gold)}
+.spec .tot{border-top:1px solid #444;margin-top:8px;padding-top:8px;color:#fff}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:11px 22px;border-radius:8px;border:2px solid var(--ink)}
+.btn.primary{background:var(--gold);border-color:var(--gold);color:var(--ink)}
+.btn.primary:hover{background:#c8951c;border-color:#c8951c}
+.btn.ghost:hover{background:var(--ink);color:#fff}
+
+/* services */
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--line);border-radius:12px;background:var(--white);margin-top:36px}
+.services div{padding:22px 24px}
+.services div+div{border-inline-start:1px solid var(--line)}
+.services h3{font-size:18px;margin-bottom:4px}
+.services p{color:var(--muted);font-size:15px}
+
+/* projects */
+.proj{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:24px 26px;margin-bottom:20px;display:grid;grid-template-columns:190px 1fr;gap:28px}
+.proj .meta{border-inline-end:1px solid var(--line);padding-inline-end:20px}
+.proj .size{font-size:34px;font-weight:800;line-height:1.2}
+.proj .size small{font-size:15px;font-weight:500;color:var(--muted)}
+.proj .date{color:var(--gold-deep);font-weight:500;font-size:14px;margin-top:6px}
+.proj h3{font-size:18px;margin-bottom:6px}
+.proj ul{padding-inline-start:20px;color:var(--muted);font-size:15px}
+.proj li{margin-bottom:2px}
+.tag{display:inline-block;font-size:13px;padding:1px 10px;border-radius:99px;background:var(--gold-soft);color:var(--gold-deep);font-weight:500;margin-bottom:8px}
+.tag.plan{background:#ececec;color:#555}
+
+/* info boxes */
+.box{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:26px 28px}
+.rows{display:grid;grid-template-columns:130px 1fr;gap:10px 16px;margin-top:8px}
+.rows dt{color:var(--muted)}
+.rows dd{font-weight:500}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.list{padding-inline-start:20px;color:var(--muted)}
+.dl{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.num{direction:ltr;unicode-bidi:embed}
+footer{padding:28px 0;color:var(--muted);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+
+@media(max-width:760px){
+  .hero-grid,.two,.proj{grid-template-columns:1fr}
+  .services{grid-template-columns:1fr}
+  .services div+div{border-inline-start:0;border-top:1px solid var(--line)}
+  .proj .meta{border-inline-end:0;border-bottom:1px solid var(--line);padding:0 0 14px}
+  section{padding:52px 0}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
 </head>
 <body>
-<div class="page-wrap">
 
-  <!-- ══ HERO ══════════════════════════════════════ -->
-  <section class="hero">
-    <div class="hero__bg-num" aria-hidden="true">۸۵٪</div>
-    <div class="hero__inner container">
-      <div class="hero__headline">
-        <div class="hero__eyebrow" data-reveal>
-          راه‌حل انرژی خورشیدی — مشهد ایران
-        </div>
-        <h1 class="h-display" data-reveal data-delay="1">
-          قبض برقتان را<br><em>تا ۸۵٪</em><br>کاهش دهید
-        </h1>
-        <div class="hero__stats" data-reveal data-delay="2" role="list">
-          <div role="listitem">
-            <div class="hero__stat-val" data-count="50" data-suffix="+">۵۰+</div>
-            <div class="hero__stat-lbl">پروژه انجام‌شده</div>
-          </div>
-          <div role="listitem">
-            <div class="hero__stat-val" data-count="85" data-suffix="٪">۸۵٪</div>
-            <div class="hero__stat-lbl">کاهش قبض</div>
-          </div>
-          <div role="listitem">
-            <div class="hero__stat-val" data-count="10" data-suffix=" سال">۱۰</div>
-            <div class="hero__stat-lbl">ضمانت</div>
-          </div>
-        </div>
-      </div>
-      <div class="hero__cta-col" data-reveal data-delay="3">
-        <a href="contact.html" class="btn btn-ink btn-lg">
-          مشاوره رایگان
-          <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true">
-            <path d="M10 7H2m4-4L2 7l4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
-        </a>
-        <a href="pricing.html" class="btn btn-ghost">محاسبه صرفه‌جویی</a>
-        <div class="hero__scroll" aria-hidden="true">اسکرول</div>
+<header>
+  <div class="wrap">
+    <a href="#home" aria-label="سولارنا"><img src="logo.png" alt="لوگوی سولارنا"></a>
+    <nav aria-label="منوی اصلی">
+      <a href="#home">معرفی</a>
+      <a href="#projects">نمونه کارها</a>
+      <a href="#repairs">تعمیرات</a>
+      <a href="#contract">نمونه قرارداد</a>
+      <a href="#contact">تماس</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section id="home" class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>پیمانکار کامل سیستم‌های خورشیدی در مشهد و خراسان رضوی</h1>
+      <p class="lead">سولارنا طراحی و اجرای سیستم‌های خورشیدی را از ابتدا تا راه‌اندازی انجام می‌دهد؛ از شبیه‌سازی در PVsyst و سازه تا سیم‌کشی و تحویل. این صفحه برای همکاران ما نوشته شده تا کارهایمان را ببینند و شرایط قرارداد را بدانند.</p>
+      <div class="btns">
+        <a class="btn primary" href="#projects">دیدن نمونه کارها</a>
+        <a class="btn ghost" href="#contract">دانلود نمونه قرارداد</a>
       </div>
     </div>
-  </section>
-
-  <!-- ══ MARQUEE ════════════════════════════════════ -->
-  <div class="marquee" aria-hidden="true">
-    <div class="marquee__track">
-      <span class="marquee__item">نصب پنل خورشیدی</span>
-      <span class="marquee__item marquee__item--sep">·</span>
-      <span class="marquee__item">انرژی پاک</span>
-      <span class="marquee__item marquee__item--sep">·</span>
-      <span class="marquee__item">مشاوره رایگان</span>
-      <span class="marquee__item marquee__item--sep">·</span>
-      <span class="marquee__item">ضمانت ۱۰ ساله</span>
-      <span class="marquee__item marquee__item--sep">·</span>
-      <span class="marquee__item">کاهش ۸۵٪ قبض</span>
-      <span class="marquee__item marquee__item--sep">·</span>
-      <span class="marquee__item">سیستم خانگی و صنعتی</span>
-      <span class="marquee__item marquee__item--sep">·</span>
-      <span class="marquee__item">نصب پنل خورشیدی</span>
-      <span class="marquee__item marquee__item--sep">·</span>
-      <span class="marquee__item">انرژی پاک</span>
-      <span class="marquee__item marquee__item--sep">·</span>
-      <span class="marquee__item">مشاوره رایگان</span>
-      <span class="marquee__item marquee__item--sep">·</span>
-      <span class="marquee__item">ضمانت ۱۰ ساله</span>
-      <span class="marquee__item marquee__item--sep">·</span>
-      <span class="marquee__item">کاهش ۸۵٪ قبض</span>
-      <span class="marquee__item marquee__item--sep">·</span>
-      <span class="marquee__item">سیستم خانگی و صنعتی</span>
-      <span class="marquee__item marquee__item--sep">·</span>
+    <div class="spec" aria-label="مشخصات یک پروژه نمونه">
+      <div><span class="k">panels   </span> <span class="v">8 × 625 W</span></div>
+      <div><span class="k">inverter </span> <span class="v">Growatt 6 kW</span></div>
+      <div><span class="k">battery  </span> <span class="v">Dyness 5.2 kWh</span></div>
+      <div><span class="k">mode     </span> <span class="v">Grid-Off</span></div>
+      <div class="tot">PV total = 5 kW &nbsp;·&nbsp; Mashhad</div>
     </div>
   </div>
-
-  <!-- ══ SERVICES ══════════════════════════════════ -->
-  <section aria-labelledby="services-h">
-    <div class="container">
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:end;margin-bottom:3rem;flex-wrap:wrap">
-        <div data-reveal>
-          <div class="s-label">خدمات ما</div>
-          <h2 class="h-title" id="services-h">راه‌حل کامل<br>انرژی خورشیدی</h2>
-        </div>
-        <p class="body-lg" data-reveal data-delay="1">
-          از مشاوره اولیه تا نصب نهایی و نگهداری پایدار — همه چیز را در یک جا بیابید.
-        </p>
-      </div>
-      <div class="services-grid" role="list">
-        <article class="svc-card" role="listitem" data-reveal>
-          <div class="svc-card__num">۰۱</div>
-          <div class="svc-card__icon" aria-hidden="true">🏠</div>
-          <h3 class="svc-card__title">سیستم خانگی</h3>
-          <p class="svc-card__body">سیستم‌های ۳ تا ۱۵ کیلوواتی برای خانه و آپارتمان. کاهش قبض از همان روز اول.</p>
-          <a href="contact.html" class="svc-card__link">دریافت مشاوره
-            <svg width="11" height="11" viewBox="0 0 14 14" fill="none" aria-hidden="true">
-              <path d="M10 7H2m4-4L2 7l4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-          </a>
-        </article>
-        <article class="svc-card" role="listitem" data-reveal data-delay="1">
-          <div class="svc-card__num">۰۲</div>
-          <div class="svc-card__icon" aria-hidden="true">🏭</div>
-          <h3 class="svc-card__title">سیستم صنعتی</h3>
-          <p class="svc-card__body">۵۰ کیلووات تا چند مگاوات برای کارخانه و مجتمع تجاری. مانیتورینگ SCADA.</p>
-          <a href="contact.html" class="svc-card__link">دریافت مشاوره
-            <svg width="11" height="11" viewBox="0 0 14 14" fill="none" aria-hidden="true">
-              <path d="M10 7H2m4-4L2 7l4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-          </a>
-        </article>
-        <article class="svc-card" role="listitem" data-reveal data-delay="2">
-          <div class="svc-card__num">۰۳</div>
-          <div class="svc-card__icon" aria-hidden="true">🔧</div>
-          <h3 class="svc-card__title">نگهداری</h3>
-          <p class="svc-card__body">سرویس فصلی، تمیزکاری پنل‌ها، کالیبراسیون اینورتر و پشتیبانی ۲۴/۷.</p>
-          <a href="contact.html" class="svc-card__link">اطلاعات بیشتر
-            <svg width="11" height="11" viewBox="0 0 14 14" fill="none" aria-hidden="true">
-              <path d="M10 7H2m4-4L2 7l4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-          </a>
-        </article>
-        <article class="svc-card" role="listitem" data-reveal data-delay="3">
-          <div class="svc-card__num">۰۴</div>
-          <div class="svc-card__icon" aria-hidden="true">📊</div>
-          <h3 class="svc-card__title">مشاوره</h3>
-          <p class="svc-card__body">ارزیابی رایگان، محاسبه بازگشت سرمایه و ارائه پیش‌فاکتور شفاف.</p>
-          <a href="contact.html" class="svc-card__link">رزرو رایگان
-            <svg width="11" height="11" viewBox="0 0 14 14" fill="none" aria-hidden="true">
-              <path d="M10 7H2m4-4L2 7l4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-          </a>
-        </article>
-      </div>
+  <div class="wrap">
+    <div class="services">
+      <div><h3>سیستم خانگی و صنعتی</h3><p>از سیستم‌های کوچک خانگی تا پمپاژ خورشیدی کشاورزی و پروژه‌های صنعتی.</p></div>
+      <div><h3>طراحی و اجرای کامل</h3><p>شبیه‌سازی با PVsyst، سازه، نصب پنل‌ها، سیم‌کشی و راه‌اندازی.</p></div>
+      <div><h3>تعمیرات و نگهداری</h3><p>واحد تعمیرات در مشهد، سرویس دوره‌ای و عیب‌یابی اینورتر و باتری.</p></div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- ══ STATS ══════════════════════════════════════ -->
-  <section aria-label="آمار شرکت">
-    <div class="container">
-      <div class="stats-row" role="list" data-reveal>
-        <div class="stat-box" role="listitem">
-          <div class="stat-box__val" data-count="50" data-suffix="+">۵۰+</div>
-          <div class="stat-box__lbl">پروژه تکمیل‌شده</div>
-        </div>
-        <div class="stat-box" role="listitem">
-          <div class="stat-box__val" data-count="85" data-suffix="٪">۸۵٪</div>
-          <div class="stat-box__lbl">میانگین کاهش قبض</div>
-        </div>
-        <div class="stat-box" role="listitem">
-          <div class="stat-box__val" data-count="98" data-suffix="٪">۹۸٪</div>
-          <div class="stat-box__lbl">رضایت مشتریان</div>
-        </div>
-        <div class="stat-box" role="listitem">
-          <div class="stat-box__val" data-count="4" data-suffix=".۵ سال">۴</div>
-          <div class="stat-box__lbl">میانگین بازگشت سرمایه</div>
+<section id="projects">
+  <div class="wrap">
+    <h2>نمونه کارها</h2>
+    <p class="sec-intro">پروژه‌های اخیر ما در مشهد و اطراف آن. در همه آن‌ها سولارنا پیمانکار کامل بوده است (طراحی و اجرا).</p>
+
+    <article class="proj">
+      <div class="meta">
+        <div class="size">۵ <small>کیلووات</small></div>
+        <div class="date">مرداد ۱۴۰۵</div>
+      </div>
+      <div>
+        <span class="tag">تکمیل‌شده</span>
+        <h3>سیستم خورشیدی Grid-Off با باتری، مجموعه گوهردشت، مشهد</h3>
+        <ul>
+          <li>۸ پنل ۶۲۵ واتی Solar JA، اینورتر ۶ کیلوواتی Growatt و باتری ۵٫۲ کیلووات‌ساعتی Dyness</li>
+          <li>پیمانکار کامل (طراحی و اجرا): سازه، نصب پنل‌ها، سیم‌کشی و راه‌اندازی</li>
+          <li>استفاده از تحلیل سایه‌اندازی (Shading Near) در PVsyst برای شبیه‌سازی سیستم</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="proj">
+      <div class="meta">
+        <div class="size">۶٫۲ <small>کیلووات</small></div>
+        <div class="date">شهریور ۱۴۰۵</div>
+      </div>
+      <div>
+        <span class="tag">تکمیل‌شده</span>
+        <h3>سیستم خورشیدی Grid-Off با باتری، روستای رهن، گناباد</h3>
+        <ul>
+          <li>۱۰ پنل ۶۲۰ واتی Jinko روی استراکچر گالوانیزه، اینورتر ۶ کیلوواتی Growatt و باتری ۵٫۲ کیلووات‌ساعتی Deye</li>
+          <li>پیمانکار کامل (طراحی و اجرا): نصب پنل‌ها، سیم‌کشی و راه‌اندازی</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="proj">
+      <div class="meta">
+        <div class="size">۲۲ <small>کیلووات</small></div>
+        <div class="date">۱۴۰۵</div>
+      </div>
+      <div>
+        <span class="tag plan">در مرحله طراحی</span>
+        <h3>سیستم پمپاژ خورشیدی برای کشاورزی، روستای تلی، اطراف نیشابور</h3>
+        <ul>
+          <li>پمپ ۱۵ اسب‌بخار سه‌فاز، عمق چاه ۵۰ متر؛ بازدید از محل انجام شده و سیستم در مرحله طراحی است</li>
+          <li>پیمانکار کامل (طراحی و اجرا)</li>
+        </ul>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="repairs">
+  <div class="wrap">
+    <h2>واحد تعمیرات</h2>
+    <p class="sec-intro">برای سیستم‌هایی که نصب کرده‌ایم و همچنین عیب‌یابی و سرویس سیستم‌های دیگر، به واحد تعمیرات مشهد مراجعه کنید.</p>
+    <div class="two">
+      <div class="box">
+        <dl class="rows">
+          <dt>آدرس</dt><dd>مشهد، الهیه ۱، عظیم رزم ۱/۴</dd>
+          <dt>ساعت کاری</dt><dd>۸ تا ۱۶</dd>
+          <dt>تلفن</dt><dd class="num"><!-- TODO: شماره واحد تعمیرات --> ۰۵۱-XXXXXXXX</dd>
+        </dl>
+        <div class="btns">
+          <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B4%D9%87%D8%AF%20%D8%A7%D9%84%D9%87%DB%8C%D9%87%20%DB%B1%20%D8%B9%D8%B8%DB%8C%D9%85%20%D8%B1%D8%B2%D9%85%20%DB%B1%2F%DB%B4" target="_blank" rel="noopener">مسیریابی روی نقشه</a>
         </div>
       </div>
-    </div>
-  </section>
-
-  <!-- ══ PROCESS ════════════════════════════════════ -->
-  <section aria-labelledby="process-h">
-    <div class="container">
-      <div style="margin-bottom:2.5rem" data-reveal>
-        <div class="s-label">چطور کار می‌کند</div>
-        <h2 class="h-title" id="process-h">در ۴ مرحله<br>شروع کنید</h2>
-      </div>
-      <div class="process-list" data-reveal data-delay="1">
-        <div class="process-item">
-          <div class="process-item__num">۰۱</div>
-          <div>
-            <div class="process-item__title">مشاوره رایگان</div>
-            <div class="process-item__desc">کارشناسان ما مصرف و ملک شما را بررسی می‌کنند. بدون هزینه، بدون تعهد.</div>
-          </div>
-          <div class="process-item__icon" aria-hidden="true">📋</div>
-        </div>
-        <div class="process-item">
-          <div class="process-item__num">۰۲</div>
-          <div>
-            <div class="process-item__title">طراحی سفارشی</div>
-            <div class="process-item__desc">سیستم بهینه برای شما طراحی و پیش‌فاکتور شفاف ارائه می‌شود.</div>
-          </div>
-          <div class="process-item__icon" aria-hidden="true">📐</div>
-        </div>
-        <div class="process-item">
-          <div class="process-item__num">۰۳</div>
-          <div>
-            <div class="process-item__title">نصب حرفه‌ای</div>
-            <div class="process-item__desc">تیم متخصص در ۱ تا ۳ روز، با رعایت کامل استانداردهای ایمنی نصب می‌کند.</div>
-          </div>
-          <div class="process-item__icon" aria-hidden="true">⚡</div>
-        </div>
-        <div class="process-item">
-          <div class="process-item__num">۰۴</div>
-          <div>
-            <div class="process-item__title">شروع صرفه‌جویی</div>
-            <div class="process-item__desc">از همان اولین قبض برق تفاوت را حس کنید. مانیتورینگ آنلاین رایگان.</div>
-          </div>
-          <div class="process-item__icon" aria-hidden="true">📱</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ══ TESTIMONIALS ═══════════════════════════════ -->
-  <section aria-labelledby="testi-h">
-    <div class="container">
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start">
-        <div data-reveal>
-          <div class="s-label">نظر مشتریان</div>
-          <h2 class="h-title" id="testi-h">مشتریان ما<br>چه می‌گویند؟</h2>
-          <p class="body-lg" style="margin-top:1rem">نتایج واقعی از مشتریان سراسر ایران.</p>
-        </div>
-        <div data-reveal data-delay="1">
-          <div class="carousel" role="region" aria-label="نظرات مشتریان">
-            <div class="carousel__track">
-              <div class="carousel__slide carousel__slide--active">
-                <div class="carousel__quote">مشتری ۰۱</div>
-                <p class="carousel__text">«بعد از نصب سیستم ۸ کیلوواتی، قبض ماهانه ما از ۳.۵ میلیون به ۴۵۰ هزار تومان رسید. باورنکردنی بود!»</p>
-                <div class="carousel__author">
-                  <div class="carousel__avatar" aria-hidden="true">👨</div>
-                  <div>
-                    <div class="carousel__name">محمد رضایی</div>
-                    <div class="carousel__role">صاحب‌خانه، تهران</div>
-                  </div>
-                </div>
-              </div>
-              <div class="carousel__slide">
-                <div class="carousel__quote">مشتری ۰۲</div>
-                <p class="carousel__text">«کارخانه ما ماهانه ۷۱ میلیون تومان صرفه‌جویی دارد. بهترین سرمایه‌گذاری صنعتی که تا حالا کردیم.»</p>
-                <div class="carousel__author">
-                  <div class="carousel__avatar" aria-hidden="true">👩</div>
-                  <div>
-                    <div class="carousel__name">فاطمه احمدی</div>
-                    <div class="carousel__role">مدیرعامل، اصفهان</div>
-                  </div>
-                </div>
-              </div>
-              <div class="carousel__slide">
-                <div class="carousel__quote">مشتری ۰۳</div>
-                <p class="carousel__text">«نصب سریع، قیمت شفاف، بازگشت سرمایه سریع‌تر از پیش‌بینی. سولارنا را به همه توصیه می‌کنم.»</p>
-                <div class="carousel__author">
-                  <div class="carousel__avatar" aria-hidden="true">👨‍💼</div>
-                  <div>
-                    <div class="carousel__name">علی کریمی</div>
-                    <div class="carousel__role">مالک مجتمع تجاری، شیراز</div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="carousel__controls" aria-label="کنترل‌های کاروسل">
-              <button class="carousel__prev" aria-label="قبلی">
-                <svg width="13" height="13" viewBox="0 0 14 14" fill="none">
-                  <path d="M4 7h8M6 3l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                </svg>
-              </button>
-              <button class="carousel__next" aria-label="بعدی">
-                <svg width="13" height="13" viewBox="0 0 14 14" fill="none">
-                  <path d="M10 7H2m4-4L2 7l4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                </svg>
-              </button>
-              <div class="carousel__dots" role="tablist">
-                <button class="carousel__dot carousel__dot--active" role="tab" aria-label="اسلاید ۱"></button>
-                <button class="carousel__dot" role="tab" aria-label="اسلاید ۲"></button>
-                <button class="carousel__dot" role="tab" aria-label="اسلاید ۳"></button>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ══ CTA ════════════════════════════════════════ -->
-  <div class="cta-strip" data-reveal>
-    <div class="container">
-      <h2 class="h-title">همین امروز شروع کنید.</h2>
-      <p class="body-lg">یک مشاوره رایگان ۳۰ دقیقه‌ای رزرو کنید.</p>
-      <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap">
-        <a href="contact.html" class="btn btn-lg" style="background:var(--bg);color:var(--ink)">رزرو مشاوره رایگان</a>
-        <a href="pricing.html" class="btn btn-ghost btn-lg">محاسبه صرفه‌جویی</a>
+      <div class="box">
+        <h3 style="font-size:18px;margin-bottom:6px">خدمات واحد تعمیرات</h3>
+        <ul class="list">
+          <li>سرویس دوره‌ای و تمیزکاری پنل‌ها</li>
+          <li>کالیبراسیون و عیب‌یابی اینورتر</li>
+          <li>بررسی وضعیت باتری</li>
+          <li>پشتیبانی پس از نصب</li>
+        </ul>
       </div>
     </div>
   </div>
+</section>
 
-</div>
-<script src="js/components.js"></script>
-<script src="js/main.js"></script>
+<section id="contract">
+  <div class="wrap">
+    <h2>نمونه قرارداد</h2>
+    <p class="sec-intro">پیش از شروع همکاری، نمونه قرارداد را بخوانید تا از مفاد و شرایط آن مطلع باشید.</p>
+    <div class="box dl">
+      <div>
+        <strong>نمونه قرارداد طراحی و اجرای سیستم خورشیدی</strong>
+        <div style="color:var(--muted);font-size:14px">فایل PDF</div>
+      </div>
+      <a class="btn primary" href="contracts/sample-contract.pdf" download>دانلود قرارداد</a>
+    </div>
+  </div>
+</section>
+
+<section id="contact" style="border-bottom:0">
+  <div class="wrap">
+    <h2>تماس با ما</h2>
+    <p class="sec-intro">برای همکاری، ارجاع پروژه یا هماهنگی بازدید با ما در تماس باشید.</p>
+    <div class="box">
+      <dl class="rows">
+        <dt>شهر</dt><dd>مشهد</dd>
+        <dt>تلفن</dt><dd class="num"><!-- TODO: شماره تماس اصلی --> 09155661639</dd>
+        <dt>آدرس واحد تعمیرات</dt><dd>مشهد، الهیه ۱، عظیم رزم ۱/۴ (۸ تا ۱۶)</dd>
+        <dt>وب‌سایت</dt><dd class="num"><a href="https://solarna.ir">solarna.ir</a></dd>
+      </dl>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>سولارنا · Powering a brighter future</span>
+    <span>مشهد، ایران</span>
+  </div>
+</footer>
+
 </body>
 </html>
